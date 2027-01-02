@@ -231,6 +231,7 @@ dialog::backdrop{background:#101d487d;backdrop-filter:blur(9px)}
 .shortcuts span{border-radius:12px;width:62px;height:54px;background-image:var(--portraits);background-size:auto 306%;background-position:100% 0}
 .shortcuts .classroom{background-position:12% 50%}
 .shortcuts .agent{background-position:47% 100%}
+.shortcuts .gateway{background:none}
 .shortcuts .account{background:#e1f9f6;color:#0c968e}
 .shortcuts .account .icon{width:32px;height:32px}
 .shortcuts small{color:var(--muted);margin-top:4px;font-size:.875rem}

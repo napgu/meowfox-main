@@ -2,6 +2,12 @@
 
 静态产品门户。运行 `python3 -m http.server 8000 --bind 127.0.0.1`，在浏览器打开 [本地预览](http://127.0.0.1:8000/)。无需安装依赖或构建，也可以直接打开 `index.html`。
 
+## Cloudflare Workers 预览
+
+Cloudflare 在 PR 分支运行 `npx wrangler preview`。`wrangler.jsonc` 中的 `previews` 空对象启用预览，静态资源目录保留在顶层 `assets.directory`。Wrangler 将首页、样式、脚本、站标和 `assets/` 复制到 `dist/`，只发布这个目录。
+
+在仓库根目录运行 `npx wrangler@4 deploy --dry-run` 可在本地检查打包，无需发布。实际预览结果以 PR 上的 `Workers Builds: meowfox-main` 为准。
+
 ## 页面维护
 
 - `index.html` 包含首屏、喵湖三阁、小课堂、关于喵狐、故事集与画廊的结构。修改外部地址时同步更新三阁服务与「开始使用」弹窗。站内锚点继续使用 `#home`、`#services`、`#guides`、`#about`。

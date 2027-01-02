@@ -1,0 +1,11 @@
+{
+  "name": "meowfox-main",
+  "compatibility_date": "2026-01-01",
+  "previews": {},
+  "build": {
+    "command": "mkdir -p dist && cp -r index.html style.css page.js favicon.ico assets dist/"
+  },
+  "assets": {
+    "directory": "./dist"
+  }
+}
