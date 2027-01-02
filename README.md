@@ -4,9 +4,9 @@
 
 ## Cloudflare Workers 预览
 
-PR 预览和正式发布共用 `wrangler.jsonc` 中的静态目录。根目录通过 `.assetsignore` 只发布首页、脚本、样式、站标和 `assets/`。新增根目录公开文件时请同步更新这份清单。
+Cloudflare 在 PR 分支运行 `npx wrangler preview`。`wrangler.jsonc` 中的 `previews` 空对象启用预览，静态资源目录保留在顶层 `assets.directory`。Wrangler 将首页、样式、脚本、站标和 `assets/` 复制到 `dist/`，只发布这个目录。
 
-在仓库根目录运行 `npx wrangler@4 versions upload --dry-run` 可检查预览打包，运行 `npx wrangler@4 deploy --dry-run` 可检查正式打包。两个命令都不会发布版本。
+在仓库根目录运行 `npx wrangler@4 deploy --dry-run` 可在本地检查打包，无需发布。实际预览结果以 PR 上的 `Workers Builds: meowfox-main` 为准。
 
 ## 页面维护
 
