@@ -2,6 +2,12 @@
 
 静态产品门户。运行 `python3 -m http.server 8000 --bind 127.0.0.1`，在浏览器打开 [本地预览](http://127.0.0.1:8000/)。无需安装依赖或构建，也可以直接打开 `index.html`。
 
+## Cloudflare Workers 预览
+
+PR 预览和正式发布共用 `wrangler.jsonc` 中的静态目录。根目录通过 `.assetsignore` 只发布首页、脚本、样式、站标和 `assets/`。新增根目录公开文件时请同步更新这份清单。
+
+在仓库根目录运行 `npx wrangler@4 versions upload --dry-run` 可检查预览打包，运行 `npx wrangler@4 deploy --dry-run` 可检查正式打包。两个命令都不会发布版本。
+
 ## 页面维护
 
 - `index.html` 包含首屏、喵湖三阁、小课堂、关于喵狐、故事集与画廊的结构。修改外部地址时同步更新三阁服务与「开始使用」弹窗。站内锚点继续使用 `#home`、`#services`、`#guides`、`#about`。
